@@ -1,0 +1,6 @@
+{
+  "name": "notes-service",
+  "private": false,
+  "type": "commonjs",
+  "scripts": { "test": "node --test test/*.test.js" }
+}
